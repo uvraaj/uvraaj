@@ -119,13 +119,13 @@
              src="https://custom-icon-badges.demolab.com/badge/-0A66C2?logo=linkedin-white&logoColor=fff" 
              alt="LinkedIn"
              width="5%"/></a>
-    <a href="https://twitter.com/uvxraaj" target="blank">
+    <a href="https://twitter.com/x" target="blank">
         <img 
             align="center" 
             src="https://img.shields.io/badge/-%23000000.svg?logo=X&logoColor=white" 
             alt="Twitter"
             width="5%"/></a>
-    <a href="https://www.instagram.com/kasxhyapp" target="blank">
+    <a href="https://www.instagram.com/instagram" target="blank">
         <img 
             align="center" 
             src="https://img.shields.io/badge/-%23E4405F.svg?logo=Instagram&logoColor=white" 
