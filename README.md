@@ -260,6 +260,14 @@
         width="10%"
         alt="jan 2026"></img>
     <img 
+        src="https://assets.leetcode.com/static_assets/others/2025.gif" 
+        width="10%" 
+        alt"2025"></img>
+    <img 
+        src="https://assets.leetcode.com/static_assets/others/25200.gif" 
+        width="10%"
+        alt="200 days 2025"></img>
+    <img 
         src="https://assets.leetcode.com/static_assets/others/25100.gif" 
         width="10%"
         alt="100 days 2025"></img>
