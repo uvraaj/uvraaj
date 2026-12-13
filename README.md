@@ -188,6 +188,10 @@
         width="10%" 
         alt"coin"></img>
     <img 
+        src="https://assets.leetcode.com/static_assets/others/2026.gif" 
+        width="10%" 
+        alt"2026"></img>
+    <img 
         src="https://assets.leetcode.com/static_assets/others/Top_SQL_50.gif" 
         width="10%" 
         alt"top sql 50"></img>
